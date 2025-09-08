@@ -1,0 +1,102 @@
+# Build directories
+build/
+cmake-build-*/
+out/
+
+# Compiled binaries
+*.exe
+*.out
+*.app
+matching_engine
+matching_engine_tests
+matching_engine_benchmarks
+market_data_generator
+backtester
+
+# Object files
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+
+# Static libraries
+*.a
+*.lib
+*.la
+
+# Shared libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Makefile
+*.cmake
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Profiling and debugging
+*.gcda
+*.gcno
+*.gcov
+callgrind.out.*
+massif.out.*
+*.prof
+
+# Test outputs
+test_results/
+*.csv
+*.log
+*.txt
+
+# Temporary files
+*.tmp
+*.temp
+
+# Core dumps
+core
+core.*
+
+# Backup files
+*.bak
+*.backup
+
+# Package files
+*.tar.gz
+*.zip
+*.rar
+
+# Documentation generated files
+docs/html/
+docs/latex/
+
+# Data files (except examples)
+*.dat
+market_data.csv
+backtest_results.csv
+results.csv
+*.json
+
+# Exception for example data
+!examples/*.csv
+!examples/*.json
